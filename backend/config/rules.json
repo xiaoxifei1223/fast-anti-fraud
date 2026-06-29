@@ -1,0 +1,16 @@
+[
+  {
+    "field": "amount",
+    "op": "gt",
+    "value": 10000,
+    "score": 0.95,
+    "reason": "amount_too_high"
+  },
+  {
+    "field": "velocity_1h",
+    "op": "gt",
+    "value": 50,
+    "score": 0.95,
+    "reason": "velocity_too_high"
+  }
+]
